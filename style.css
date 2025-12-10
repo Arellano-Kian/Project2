@@ -1,0 +1,161 @@
+h1 {
+    font-size: 50px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+h3 {
+    font-size: 30px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+}
+
+p {
+    font-weight: 100;
+}
+
+.nav {
+    text-align: center;
+    font-size: 30px;
+}
+
+.nav:hover {
+    background-color: hsl(0, 0%, 67%);
+}
+
+.title1 {
+    display: grid;
+    grid-template-rows:170px;
+    grid-template-columns:1fr 1fr 1fr;
+    padding: 15px;
+}
+
+ .yellow {
+    background-color: rgb(255, 208, 0);
+    grid-column: span 2;
+}
+
+.img {
+    background-color: rgb(199, 18, 18);
+    text-align: center;
+}
+
+.helm {
+    height:160px;
+    border-radius: 10%;
+}
+
+.tonii {
+    height: 300px;
+    float: left;
+    padding:10px;
+    padding-right: 20px;
+    border-radius: 10%;
+}
+
+.ton {
+    padding-right: 100px;
+}
+
+.tony{
+    font-weight: 100;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+.marks {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 170px;
+    text-align: center;
+    padding-bottom: 400px;
+}
+
+.pro {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 200px;
+    text-align: center;
+}
+
+.mark1 {
+    height: 330px;
+    border-radius: 10%;
+}
+
+.mark2 {
+    height: 330px;
+    border-radius: 10%;
+}
+
+.mark3 {
+    height: 330px;
+    border-radius: 10%;
+}
+
+.stane {
+    border-radius: 10%;
+}
+
+.monger {
+    border-radius: 10%;
+}
+
+.title2 {
+    display: grid;
+    grid-template-rows:170px;
+    grid-template-columns:1fr 1fr 1fr;
+    padding: 15px;
+}
+
+.page2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 380px 380px ;
+    gap: 30px;
+}
+.tonyy1 {
+    height: 350px;
+    border-radius: 10%;
+    justify-self: center;
+    align-self: center;
+}
+
+.tonyy3 {
+    grid-column: span 2;
+    font-weight: 100;
+    line-height: 1.6;
+}
+.tonyyy {
+    grid-column: span 2;
+}
+
+.tonyyy3 {
+    justify-self: center;
+    align-self: center;
+}
+.tonyyyy2 {
+    justify-self: center;
+    align-self: center;
+    border-radius: 10%
+}
+
+.nelement {
+    height: 350px;
+    border-radius: 10%;
+}
+
+.pelement {
+    grid-column: span 2;
+}
+
+.vid {
+    border-radius: 10%;
+    height: 380px;
+}
